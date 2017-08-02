@@ -1,12 +1,34 @@
-## Learning resources
+## Learning Resources
 
 ### Papers
 
-TODO
+* [Memory Barriers: a Hardware View for Software Hackers](http://www.rdrop.com/users/paulmck/scalability/paper/whymb.2009.04.05a.pdf)
+* [Practical lock-freedom - Keir Fraser](https://www.cl.cam.ac.uk/techreports/UCAM-CL-TR-579.pdf)
+* [Reclaiming Memory for Lock-Free Data Structures: There has to be a Better Way](www.cs.toronto.edu/~tabrown/debra/paper.pdf)
+* [Comparative Performance of Memory Reclamation Strategies for Lock-free and Concurrently-readable Data Structures](http://www.cs.toronto.edu/~tomhart/papers/tomhart_thesis.pdf)
+* [Lock-Free Data Structures with Hazard Pointers](https://erdani.com/publications/cuj-2004-12.pdf)
+* [Lock-Free Data Structures](https://erdani.com/publications/cuj-2004-10.pdf)
+* [Hazard Pointers: Safe Memory Reclamation for Lock-Free Objects](https://www.research.ibm.com/people/m/michael/ieeetpds-2004.pdf)
+* [What Every Programmer Should Know About Memory](https://www.akkadia.org/drepper/cpumemory.pdf)
+* [Simple, Fast, and Practical Non-Blocking and Blocking Concurrent Queue Algorithms](http://www.research.ibm.com/people/m/michael/podc-1996.pdf)
+* [Fast and Robust Memory Reclamation for Concurrent Data Structures](https://infoscience.epfl.ch/record/218413/files/qsense-techrep.pdf)
+* [Fast non-intrusive memory reclamation for highly-concurrent data structures](https://labs.oracle.com/pls/apex/f?p=labs:40150:0::::P40000_PUBLICATION_ID:4899)
+* [Project Snowflake: Non-blocking safe manual memory management in .NET](https://www.microsoft.com/en-us/research/publication/project-snowflake-non-blocking-safe-manual-memory-management-net/#)
+* [High Performance Transactions in Deuteronomy](cidrdb.org/cidr2015/Papers/CIDR15_Paper15.pdf)
+* [The Bw-Tree: A B-tree for New Hardware Platforms](https://www.microsoft.com/en-us/research/publication/the-bw-tree-a-b-tree-for-new-hardware/#)
+* [The ART of Practical Synchronization](https://db.in.tum.de/~leis/papers/artsync.pdf)
 
 ### Articles
 
-TODO
+* [Preshing on Programming](http://preshing.com/archives/)
+* [Mechanical Sympathy](https://mechanical-sympathy.blogspot.com/)
+* [Concurrency Freaks](http://concurrencyfreaks.blogspot.com/)
+* [Concurrency in the D Programming Language](http://www.informit.com/articles/article.aspx?p=1609144&seqNum=16)
+* [Lock-free Data Structures. The Inside. Memory Management Schemes](https://kukuruku.co/post/lock-free-data-structures-the-inside-memory-management-schemes/)
+* [Lock-freedom without garbage collection](https://aturon.github.io/blog/2015/08/27/epoch/)
+* [Linked Lists: Locking, Lock-Free, and Beyond...](www.cs.nyu.edu/courses/fall05/G22.2631-001/lists.slides2.pdf)
+* [Locking in WebKit](https://webkit.org/blog/6161/locking-in-webkit/)
+* [Lock Free Queues Index](http://psy-lob-saw.blogspot.hr/p/lock-free-queues.html)
 
 ### Videos
 
@@ -15,11 +37,25 @@ TODO
   * [Part 2](https://www.youtube.com/watch?v=BCXrG1M65HU)
   * [Part 3](https://www.youtube.com/watch?v=u9pbPpZXu18)
   * [Part 4](https://www.youtube.com/watch?v=2nc7IqfshgQ&t=1s)
+* C++ and Beyond 2012: Herb Sutter - atomic<> Weapons
+  * [Part 1](https://channel9.msdn.com/Shows/Going+Deep/Cpp-and-Beyond-2012-Herb-Sutter-atomic-Weapons-1-of-2)
+  * [Part 2](https://channel9.msdn.com/Shows/Going+Deep/Cpp-and-Beyond-2012-Herb-Sutter-atomic-Weapons-2-of-2)
+* CppCon 2014: Herb Sutter "Lock-Free Programming (or, Juggling Razor Blades)"
+  * [Part 1](https://www.youtube.com/watch?v=c1gO9aB9nbs)
+  * [Part 2](https://www.youtube.com/watch?v=CmxkPChOcvw)
+* [Engineering Concurrent Library Components](https://www.youtube.com/watch?v=sq0MX3fHkro)
+* [A Fast Wait-Free Hash Table](https://www.youtube.com/watch?v=WYXgtXWejRM)
 
-## Related projects
+### Books
+
+* C++ Concurrency in Action
+* The Art of Multiprocessor Programming
+
+## Related Projects
 
 * [Junction](https://github.com/preshing/junction) - Concurrent hash tables
 * [libcds](https://github.com/khizmax/libcds) - Concurrent data structures
+* [liburcu](liburcu.org) - Userspace RCU (read-copy-update) library
 * [liblfds](https://liblfds.org/) - Lock-free data structures
 * [Tervel](https://github.com/ucf-cs/Tervel) - Fast wait-free algorithms designed for shared memory systems
 * [Folly](https://github.com/facebook/folly) - Facebook Open Source Library
@@ -31,8 +67,13 @@ TODO
 * [snaptree](https://github.com/nbronson/snaptree) - Concurrent TreeMap w/ efficient support for clone() and consistent iteration 
 * [System.Collections.Concurrent](https://github.com/mono/mono/tree/mono-3.12.1/mcs/class/corlib/System.Collections.Concurrent) - A Mono library implemented in C#
 * [Scala Parallel Collections](https://github.com/scala/scala-parallel-collections/tree/master/core/src/main/scala/scala/collection/parallel) - Parallel collections standard library module for Scala 2.13+ 
+* [Boost.Lockfree](www.boost.org/doc/libs/1_60_0/doc/html/lockfree.html)
 * [skiptree](https://github.com/mspiegel/lockfreeskiptree) - Drop-in replacement for java.util.concurrent.ConcurrentSkipList[Map|Set]
 * [Partical lock-free data structures](www.cl.cam.ac.uk/research/srg/netos/projects/archive/lock-free/) - By University of Cambridge
 * [moodycamel::ConcurrentQueue](https://github.com/cameron314/concurrentqueue) - An industrial-strength lock-free queue for C++
 * [wangziqi2013/BwTree](https://github.com/wangziqi2013/BwTree) - An open sourced implementation of Bw-Tree in SQL Server Hekaton
 * [Parallel Patterns Library](https://msdn.microsoft.com/en-us/library/dd504906.aspx) - Parallel Containers and Objects
+* [reagents](https://github.com/ocamllabs/reagents) - Reagents for multicore OCaml
+* [ASCYLIB](https://github.com/LPD-EPFL/ASCYLIB) - Concurrent-search data-structure library with over 40 implementantions of linked lists, hash tables, skip lists, binary search trees, queues, and stacks
+* [ssmem](https://github.com/LPD-EPFL/ssmem) - A simple object-based memory allocator with epoch-based garbage collection
+* [palmtree](https://github.com/runshenzhu/palmtree) - An implementation of Intel's concurrent B+Tree (Palm Tree) 
