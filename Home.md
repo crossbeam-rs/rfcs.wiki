@@ -45,6 +45,7 @@
   * [Part 2](https://www.youtube.com/watch?v=CmxkPChOcvw)
 * [Engineering Concurrent Library Components](https://www.youtube.com/watch?v=sq0MX3fHkro)
 * [A Fast Wait-Free Hash Table](https://www.youtube.com/watch?v=WYXgtXWejRM)
+* [Lock-free programming with modern C++ - Timur Doumler [ACCU 2017]](https://www.youtube.com/watch?v=qdrp6k4rcP4)
 
 ### Books
 
