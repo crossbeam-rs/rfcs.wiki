@@ -29,6 +29,7 @@
 * [Linked Lists: Locking, Lock-Free, and Beyond...](www.cs.nyu.edu/courses/fall05/G22.2631-001/lists.slides2.pdf)
 * [Locking in WebKit](https://webkit.org/blog/6161/locking-in-webkit/)
 * [Lock Free Queues Index](http://psy-lob-saw.blogspot.hr/p/lock-free-queues.html)
+* [Everything You Always Wanted to Know About Synchronization but Were Afraid to Ask](http://sigops.org/sosp/sosp13/papers/p33-david.pdf)
 
 ### Videos
 
