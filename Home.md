@@ -26,7 +26,7 @@
 * [Concurrency in the D Programming Language](http://www.informit.com/articles/article.aspx?p=1609144&seqNum=16)
 * [Lock-free Data Structures. The Inside. Memory Management Schemes](https://kukuruku.co/post/lock-free-data-structures-the-inside-memory-management-schemes/)
 * [Lock-freedom without garbage collection](https://aturon.github.io/blog/2015/08/27/epoch/)
-* [Linked Lists: Locking, Lock-Free, and Beyond...](www.cs.nyu.edu/courses/fall05/G22.2631-001/lists.slides2.pdf)
+* [Linked Lists: Locking, Lock-Free, and Beyond...](http://www.cs.nyu.edu/courses/fall05/G22.2631-001/lists.slides2.pdf)
 * [Locking in WebKit](https://webkit.org/blog/6161/locking-in-webkit/)
 * [Lock Free Queues Index](http://psy-lob-saw.blogspot.hr/p/lock-free-queues.html)
 * [Everything You Always Wanted to Know About Synchronization but Were Afraid to Ask](http://sigops.org/sosp/sosp13/papers/p33-david.pdf)
