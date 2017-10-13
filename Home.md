@@ -30,6 +30,7 @@
 * [Locking in WebKit](https://webkit.org/blog/6161/locking-in-webkit/)
 * [Lock Free Queues Index](http://psy-lob-saw.blogspot.hr/p/lock-free-queues.html)
 * [Everything You Always Wanted to Know About Synchronization but Were Afraid to Ask](http://sigops.org/sosp/sosp13/papers/p33-david.pdf)
+* [FAAArrayQueue - MPMC lock-free queue](http://concurrencyfreaks.blogspot.hr/2016/11/faaarrayqueue-mpmc-lock-free-queue-part.html)
 
 ### Videos
 
