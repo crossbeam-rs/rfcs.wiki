@@ -48,6 +48,7 @@
 * [Engineering Concurrent Library Components](https://www.youtube.com/watch?v=sq0MX3fHkro)
 * [A Fast Wait-Free Hash Table](https://www.youtube.com/watch?v=WYXgtXWejRM)
 * [Lock-free programming with modern C++ - Timur Doumler [ACCU 2017]](https://www.youtube.com/watch?v=qdrp6k4rcP4)
+* [CppCon 2016: Hans Boehm “Using weakly ordered C++ atomics correctly"](https://www.youtube.com/watch?v=M15UKpNlpeM)
 
 ### Books
 
