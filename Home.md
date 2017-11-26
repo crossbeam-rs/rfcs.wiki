@@ -32,6 +32,7 @@
 * [Everything You Always Wanted to Know About Synchronization but Were Afraid to Ask](http://sigops.org/sosp/sosp13/papers/p33-david.pdf)
 * [FAAArrayQueue - MPMC lock-free queue](http://concurrencyfreaks.blogspot.hr/2016/11/faaarrayqueue-mpmc-lock-free-queue-part.html)
 * [concurrency.markmail.org](http://concurrency.markmail.org/search/?q=lock-free)
+* [Designing a lock-free, wait-free hash map](https://shlomisteinberg.com/2015/09/28/designing-a-lock-free-wait-free-hash-map/)
 
 ### Videos
 
