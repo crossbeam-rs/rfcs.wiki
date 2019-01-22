@@ -4,7 +4,7 @@
 
 * [Memory Barriers: a Hardware View for Software Hackers](http://www.rdrop.com/users/paulmck/scalability/paper/whymb.2009.04.05a.pdf)
 * [Practical lock-freedom - Keir Fraser](https://www.cl.cam.ac.uk/techreports/UCAM-CL-TR-579.pdf)
-* [Reclaiming Memory for Lock-Free Data Structures: There has to be a Better Way](www.cs.toronto.edu/~tabrown/debra/paper.pdf)
+* [Reclaiming Memory for Lock-Free Data Structures: There has to be a Better Way](http://www.cs.toronto.edu/~tabrown/debra/fullpaper.pdf)
 * [Comparative Performance of Memory Reclamation Strategies for Lock-free and Concurrently-readable Data Structures](http://www.cs.toronto.edu/~tomhart/papers/tomhart_thesis.pdf)
 * [Lock-Free Data Structures with Hazard Pointers](https://erdani.com/publications/cuj-2004-12.pdf)
 * [Lock-Free Data Structures](https://erdani.com/publications/cuj-2004-10.pdf)
@@ -73,9 +73,9 @@
 * [snaptree](https://github.com/nbronson/snaptree) - Concurrent TreeMap w/ efficient support for clone() and consistent iteration 
 * [System.Collections.Concurrent](https://github.com/mono/mono/tree/mono-3.12.1/mcs/class/corlib/System.Collections.Concurrent) - A Mono library implemented in C#
 * [Scala Parallel Collections](https://github.com/scala/scala-parallel-collections/tree/master/core/src/main/scala/scala/collection/parallel) - Parallel collections standard library module for Scala 2.13+ 
-* [Boost.Lockfree](www.boost.org/doc/libs/1_60_0/doc/html/lockfree.html)
+* [Boost.Lockfree](http://www.boost.org/doc/libs/1_60_0/doc/html/lockfree.html)
 * [skiptree](https://github.com/mspiegel/lockfreeskiptree) - Drop-in replacement for java.util.concurrent.ConcurrentSkipList[Map|Set]
-* [Partical lock-free data structures](www.cl.cam.ac.uk/research/srg/netos/projects/archive/lock-free/) - By University of Cambridge
+* [Partical lock-free data structures](http://www.cl.cam.ac.uk/research/srg/netos/projects/archive/lock-free/) - By University of Cambridge
 * [moodycamel::ConcurrentQueue](https://github.com/cameron314/concurrentqueue) - An industrial-strength lock-free queue for C++
 * [wangziqi2013/BwTree](https://github.com/wangziqi2013/BwTree) - An open sourced implementation of Bw-Tree in SQL Server Hekaton
 * [Parallel Patterns Library](https://msdn.microsoft.com/en-us/library/dd504906.aspx) - Parallel Containers and Objects
