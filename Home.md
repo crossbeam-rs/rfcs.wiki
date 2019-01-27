@@ -5,6 +5,7 @@
 * [Memory Barriers: a Hardware View for Software Hackers](http://www.rdrop.com/users/paulmck/scalability/paper/whymb.2009.04.05a.pdf)
 * [Practical lock-freedom - Keir Fraser](https://www.cl.cam.ac.uk/techreports/UCAM-CL-TR-579.pdf)
 * [Reclaiming Memory for Lock-Free Data Structures: There has to be a Better Way](http://www.cs.toronto.edu/~tabrown/debra/fullpaper.pdf)
+* [Effective Memory Reclamation for Lock-Free Data Structures in C++](http://www.ub.tuwien.ac.at/dipl/VL/51367.pdf)
 * [Comparative Performance of Memory Reclamation Strategies for Lock-free and Concurrently-readable Data Structures](http://www.cs.toronto.edu/~tomhart/papers/tomhart_thesis.pdf)
 * [Lock-Free Data Structures with Hazard Pointers](https://erdani.com/publications/cuj-2004-12.pdf)
 * [Lock-Free Data Structures](https://erdani.com/publications/cuj-2004-10.pdf)
@@ -62,6 +63,7 @@
 
 * [Junction](https://github.com/preshing/junction) - Concurrent hash tables
 * [libcds](https://github.com/khizmax/libcds) - Concurrent data structures
+* [xenium](https://github.com/mpoeter/xenium) - A C++ library providing various concurrent data structures and reclamation schemes.
 * [liburcu](liburcu.org) - Userspace RCU (read-copy-update) library
 * [liblfds](https://liblfds.org/) - Lock-free data structures
 * [Tervel](https://github.com/ucf-cs/Tervel) - Fast wait-free algorithms designed for shared memory systems
