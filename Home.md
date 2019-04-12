@@ -78,7 +78,7 @@
 * [Scala Parallel Collections](https://github.com/scala/scala-parallel-collections/tree/master/core/src/main/scala/scala/collection/parallel) - Parallel collections standard library module for Scala 2.13+ 
 * [Boost.Lockfree](http://www.boost.org/doc/libs/1_60_0/doc/html/lockfree.html)
 * [skiptree](https://github.com/mspiegel/lockfreeskiptree) - Drop-in replacement for java.util.concurrent.ConcurrentSkipList[Map|Set]
-* [Partical lock-free data structures](http://www.cl.cam.ac.uk/research/srg/netos/projects/archive/lock-free/) - By University of Cambridge
+* [Practical lock-free data structures](http://www.cl.cam.ac.uk/research/srg/netos/projects/archive/lock-free/) - By University of Cambridge
 * [moodycamel::ConcurrentQueue](https://github.com/cameron314/concurrentqueue) - An industrial-strength lock-free queue for C++
 * [wangziqi2013/BwTree](https://github.com/wangziqi2013/BwTree) - An open sourced implementation of Bw-Tree in SQL Server Hekaton
 * [Parallel Patterns Library](https://msdn.microsoft.com/en-us/library/dd504906.aspx) - Parallel Containers and Objects
