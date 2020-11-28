@@ -15,7 +15,7 @@
 * [Fast and Robust Memory Reclamation for Concurrent Data Structures](https://infoscience.epfl.ch/record/218413/files/qsense-techrep.pdf)
 * [Fast non-intrusive memory reclamation for highly-concurrent data structures](https://labs.oracle.com/pls/apex/f?p=labs:40150:0::::P40000_PUBLICATION_ID:4899)
 * [Project Snowflake: Non-blocking safe manual memory management in .NET](https://www.microsoft.com/en-us/research/publication/project-snowflake-non-blocking-safe-manual-memory-management-net/#)
-* [High Performance Transactions in Deuteronomy](cidrdb.org/cidr2015/Papers/CIDR15_Paper15.pdf)
+* [High Performance Transactions in Deuteronomy](https://cidrdb.org/cidr2015/Papers/CIDR15_Paper15.pdf)
 * [The Bw-Tree: A B-tree for New Hardware Platforms](https://www.microsoft.com/en-us/research/publication/the-bw-tree-a-b-tree-for-new-hardware/#)
 * [The ART of Practical Synchronization](https://db.in.tum.de/~leis/papers/artsync.pdf)
 
