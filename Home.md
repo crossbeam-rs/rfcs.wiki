@@ -21,7 +21,7 @@
 
 ### Articles
 
-* [1024cores by Dmitry Vyukov](http://www.1024cores.net/)
+* [1024cores by Dmitry Vyukov](https://sites.google.com/site/1024cores/home)
 * [Preshing on Programming](http://preshing.com/archives/)
 * [Mechanical Sympathy](https://mechanical-sympathy.blogspot.com/)
 * [Concurrency Freaks](http://concurrencyfreaks.blogspot.com/)
